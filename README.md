@@ -2,7 +2,7 @@
 
 <br/>
 
-![Ankur Singh](header.svg)
+![Ankur Singh](banner.svg)
 
 <br/>
 
