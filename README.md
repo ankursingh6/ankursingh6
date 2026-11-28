@@ -1,31 +1,14 @@
-<div align="center">
+# Ankur Singh
 
-<br/>
+iOS & macOS Developer · Swift 6 · Open Source
 
-```
-  ___        _
- / _ \      | |
-/ /_\ \_ __ | | ___   _ _ __
-|  _  | '_ \| |/ / | | | '__|
-| | | | | | |   <| |_| | |
-\_| |_/_| |_|_|\_\\__,_|_|
-```
-
-<br/>
-
-**iOS & macOS Developer · Swift 6 · Open Source**
-
-[ankursingh.dev](https://ankursingh.dev) &nbsp;·&nbsp; [ankursingh.dev06@gmail.com](mailto:ankursingh.dev06@gmail.com)
-
-<br/>
-
-</div>
+[ankursingh.dev](https://ankursingh.dev) · [ankursingh.dev06@gmail.com](mailto:ankursingh.dev06@gmail.com)
 
 ---
 
-&nbsp;&nbsp;B.Tech CSE @ MIT Bengaluru &nbsp;·&nbsp; Bengaluru, India
+B.Tech CSE @ MIT Bengaluru · Bengaluru, India
 
-&nbsp;&nbsp;Building native apps that feel at home on Apple platforms.
+Building native apps that feel at home on Apple platforms.
 
 ---
 
@@ -33,9 +16,9 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [**DynamicNotch**](https://ankursingh.dev/DynamicNotch/) | Native macOS app — transforms the MacBook notch into a live Dynamic Island. Media, system activities, calendar, timers. | Swift 6 · SwiftUI · AppKit |
+| [**DynamicNotch**](https://ankursingh.dev/DynamicNotch/) | Native macOS app — transforms the MacBook notch into a live Dynamic Island. Media controls, system activities, calendar, timers. | Swift 6 · SwiftUI · AppKit |
 | [**YouTube Clone**](https://github.com/ankursingh6/Youtube-Clone) | Pixel-faithful YouTube frontend clone. | HTML · CSS · JavaScript |
-| **DSA Practice** | Ongoing algorithms and data structures solutions. | Python · JavaScript |
+| [**DSA Practice**](https://github.com/ankursingh6/DSA) | Ongoing algorithms and data structures solutions. | Python · JavaScript |
 
 ---
 
@@ -54,16 +37,8 @@ Tools        Xcode · Git · GitHub Actions
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ankursingh6&show_icons=true&hide_border=true&bg_color=000000&title_color=c8b89a&text_color=888888&icon_color=c8b89a&hide=stars&count_private=true" height="130" alt="GitHub Stats" />
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankursingh6&layout=compact&hide_border=true&bg_color=000000&title_color=c8b89a&text_color=888888&langs_count=5" height="130" alt="Top Languages" />
-
-</div>
-
----
-
-<div align="center">
-
-<sub>© 2024 Ankur Singh</sub>
+<img src="https://github-readme-stats.vercel.app/api?username=ankursingh6&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c8b89a&text_color=666666&icon_color=c8b89a&count_private=true" height="130" />
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankursingh6&layout=compact&hide_border=true&bg_color=0d1117&title_color=c8b89a&text_color=666666&langs_count=5" height="130" />
 
 </div>
