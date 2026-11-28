@@ -1,14 +1,31 @@
-# Ankur Singh
+<div align="center">
 
-iOS & macOS Developer · Swift 6 · Open Source
+<br/>
 
-[ankursingh.dev](https://ankursingh.dev) · [ankursingh.dev06@gmail.com](mailto:ankursingh.dev06@gmail.com)
+```
+  ___        _
+ / _ \      | |
+/ /_\ \_ __ | | ___  _   _ _ __
+|  _  | '_ \| |/ / | | | | '__|
+| | | | | | |   <| |_| | |
+\_| |_/_| |_|_|\_\\__,_|_|
+```
+
+<br/>
+
+**iOS & macOS Developer · Swift 6 · Open Source**
+
+[ankursingh.dev](https://ankursingh.dev) &nbsp;·&nbsp; [ankursingh.dev06@gmail.com](mailto:ankursingh.dev06@gmail.com)
+
+<br/>
+
+</div>
 
 ---
 
-B.Tech CSE @ MIT Bengaluru · Bengaluru, India
+&nbsp;&nbsp;B.Tech CSE @ MIT Bengaluru &nbsp;·&nbsp; Bengaluru, India
 
-Building native apps that feel at home on Apple platforms.
+&nbsp;&nbsp;Building native apps that feel at home on Apple platforms.
 
 ---
 
