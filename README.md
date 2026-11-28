@@ -2,17 +2,9 @@
 
 <br/>
 
-```
-    _          _
-   / \   _ __ | | ___   _ _ __
-  / _ \ | '_ \| |/ / | | | '__|
- / ___ \| | | |   <| |_| | |
-/_/   \_\_| |_|_|\_\\__,_|_|
-```
+![Ankur Singh](header.svg)
 
 <br/>
-
-**iOS & macOS Developer · Swift 6 · Open Source**
 
 [ankursingh.dev](https://ankursingh.dev) &nbsp;·&nbsp; [ankursingh.dev06@gmail.com](mailto:ankursingh.dev06@gmail.com)
 
