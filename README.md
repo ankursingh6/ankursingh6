@@ -16,7 +16,7 @@
 
 &nbsp;&nbsp;B.Tech CSE @ MIT Bengaluru &nbsp;·&nbsp; Bengaluru, India
 
-&nbsp;&nbsp;Building native apps that feel at home on Apple platforms.
+&nbsp;&nbsp;Building apps, exploring APIs, solving DSA — across native, web, and open source.
 
 ---
 
@@ -33,10 +33,10 @@
 ### Stack
 
 ```
-Languages    Swift · JavaScript · Python
-Frameworks   SwiftUI · AppKit · SwiftData
+Languages    Swift · JavaScript · Python · C++
+Frameworks   SwiftUI · AppKit · SwiftData · Node.js
 Platforms    macOS · iOS · Web
-Tools        Xcode · Git · GitHub Actions
+Tools        Xcode · Git · GitHub Actions · VS Code
 ```
 
 ---
